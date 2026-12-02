@@ -7,7 +7,6 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 ## Contents
 
 - [Adversary Emulation](#adversary-emulation)
-- [Wiretap](https://github.com/aixisstudio/Wiretap) - Cross-platform network monitor that correlates outbound flows with user presence and keeps a traffic time-baseline per process, useful for intrusion investigation and exfiltration timeline reconstruction.
 - [All-In-One Tools](#all-in-one-tools)
 - [Books](#books)
 - [Communities](#communities)
