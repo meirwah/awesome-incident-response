@@ -217,6 +217,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 
 ### Other Tools
 
+* [CISA KEV and NVD CVE MCP](https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp) - Open-source Model Context Protocol (MCP) server combining the live CISA Known Exploited Vulnerabilities (KEV) catalog and NIST NVD CVE 2.0 API for vulnerability triage and incident response, with a free keyless hosted endpoint.
 * [Cortex](https://thehive-project.org) - Cortex allows you to analyze observables such as IP and email addresses, URLs, domain names, files or hashes one by one or in bulk mode using a Web interface. Analysts can also automate these operations using its REST API.
 * [Crits](https://crits.github.io/) - Web-based tool which combines an analytic engine with a cyber threat database.
 * [Diffy](https://github.com/Netflix-Skunkworks/diffy) - DFIR tool developed by Netflix's SIRT that allows an investigator to quickly scope a compromise across cloud instances (Linux instances on AWS, currently) during an incident and efficiently triaging those instances for followup actions by showing differences against a baseline.
