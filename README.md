@@ -46,6 +46,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 
 ### All-In-One Tools
 
+* [Arcsentry](https://venemalabs.com/products/arcsentry/) - Desktop DFIR workbench for Windows and Linux evidence. Collects with its own collector or imports KAPE, Velociraptor and UAC collections, then builds timelines and session graphs; an AI investigator records ATT&CK-mapped verdicts and cites the evidence records behind each one. Commercial, free trial.
 * [Belkasoft Evidence Center](https://belkasoft.com/ec) -  The toolkit will quickly extract digital evidence from multiple sources by analyzing hard drives, drive images, memory dumps, iOS, Blackberry and Android backups, UFED, JTAG and chip-off dumps.
 * [CimSweep](https://github.com/PowerShellMafia/CimSweep) - Suite of CIM/WMI-based tools that enable the ability to perform incident response and hunting operations remotely across all versions of Windows.
 * [CIRTkit](https://github.com/byt3smith/CIRTKit) - CIRTKit is not just a collection of tools, but also a framework to aid in the ongoing unification of Incident Response and Forensics investigation processes.
