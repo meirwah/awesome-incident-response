@@ -132,6 +132,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 
 ### Knowledge Bases
 
+* [AI Security Incidents Catalog](https://github.com/SeaBar26/ai-security-incidents-catalog) - A catalogued database of 112 AI security incidents, breaches, and AI-enabled hacks, with analysis and defenses. Updated weekly.
 * [Digital Forensics Artifact Knowledge Base](https://github.com/ForensicArtifacts/artifacts-kb) - Digital Forensics Artifact Knowledge Base
 * [Windows Events Attack Samples](https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES) - Windows Events Attack Samples
 * [Windows Registry Knowledge Base](https://github.com/libyal/winreg-kb) - Windows Registry Knowledge Base
