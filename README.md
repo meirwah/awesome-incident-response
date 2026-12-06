@@ -263,6 +263,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 ### Sandboxing/Reversing Tools
 
 * [Any Run](https://app.any.run/) - Interactive online malware analysis service for dynamic and static research of most types of threats using any environment.
+* [BrowserBox](https://browserbox.io/go/int-awesome-incident-response?to=evaluate) - Commercial self-hosted remote browser isolation (RBI) platform for investigating suspicious URLs and PDFs off-endpoint, with DLP controls, remote DevTools, and static flipbook session capture.
 * [CAPA](https://github.com/mandiant/capa) - detects capabilities in executable files. You run it against a PE, ELF, .NET module, or shellcode file and it tells you what it thinks the program can do.
 * [CAPEv2](https://github.com/kevoreilly/CAPEv2) - Malware Configuration And Payload Extraction.
 * [Cuckoo](https://github.com/cuckoosandbox/cuckoo) - Open Source Highly configurable sandboxing tool.
