@@ -279,6 +279,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 * [REA](https://github.com/morluto/rea) - Local CLI and MCP server for static binary triage, including file metadata, imports, and hardening flags with supporting evidence.
 * [Reverse.IT](https://www.reverse.it/) - Alternative domain for the Hybrid-Analysis tool provided by CrowdStrike.
 * [Rizin](https://github.com/rizinorg/rizin) - UNIX-like reverse engineering framework and command-line toolset
+* [Scanify](https://scanify.to/) - Online scanner for suspicious links, files and IP addresses. Follows redirects, screenshots the page in a sandboxed browser, and checks files with ClamAV and 10,000+ YARA rules.
 * [StringSifter](https://github.com/fireeye/stringsifter) - A machine learning tool that ranks strings based on their relevance for malware analysis.
 * [Threat.Zone](https://app.threat.zone) - Cloud based threat analysis platform which include sandbox, CDR and interactive analysis for researchers.
 * [Valkyrie Comodo](https://valkyrie.comodo.com) - Valkyrie uses run-time behavior and hundreds of features from a file to perform analysis.
