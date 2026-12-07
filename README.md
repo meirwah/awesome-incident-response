@@ -129,6 +129,8 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 * [Shuffle](https://github.com/frikky/Shuffle) - A general purpose security automation platform focused on accessibility.
 * [threat_note](https://github.com/defpoint/threat_note) - Lightweight investigation notebook that allows security researchers the ability to register and retrieve indicators related to their research.
 * [Zenduty](https://www.zenduty.com) - Zenduty is a novel incident management platform providing end-to-end incident alerting, on-call management and response orchestration, giving teams greater control and automation over the incident management lifecycle.
+* [nis2-24h-seal-lite](https://github.com/pjrpjr/nis2-24h-seal-lite) - Zero-dependency Python CLI verifying EU NIS2 `(EU) 2022/2555` Art. 23 24h/72h/1-month CSIRT reporting SLAs, Art. 21 controls, and IoC Merkle roots with bilateral Ed25519 + RFC 3161 signing.
+* [sec-8k-cyber-lite](https://github.com/pjrpjr/sec-8k-cyber-lite) - Zero-dependency Python CLI computing US SEC Form 8-K Item 1.05 federal-holiday-aware 4-business-day disclosure deadlines, DOJ Attorney General written delay proofs, and Reg S-K Item 106 compliance seals.
 
 ### Knowledge Bases
 
