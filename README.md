@@ -262,6 +262,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 
 ### Sandboxing/Reversing Tools
 
+* [Abysscan](https://abysscan.com) - Open-source (MIT) Linux gVisor malware sandbox with deterministic evidence-based scoring, verified sample deletion, and 60 interactive Windows/macOS historical malware simulations.
 * [Any Run](https://app.any.run/) - Interactive online malware analysis service for dynamic and static research of most types of threats using any environment.
 * [CAPA](https://github.com/mandiant/capa) - detects capabilities in executable files. You run it against a PE, ELF, .NET module, or shellcode file and it tells you what it thinks the program can do.
 * [CAPEv2](https://github.com/kevoreilly/CAPEv2) - Malware Configuration And Payload Extraction.
