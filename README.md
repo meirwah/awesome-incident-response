@@ -297,6 +297,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 
 * [Aurora Incident Response](https://github.com/cyb3rfox/Aurora-Incident-Response) - Platform developed to build easily a detailed timeline of an incident.
 * [Highlighter](https://www.fireeye.com/services/freeware/highlighter.html) - Free Tool available from Fire/Mandiant that will depict log/text file that can highlight areas on the graphic, that corresponded to a key word or phrase. Good for time lining an infection and what was done post compromise.
+* [masstin](https://github.com/jupyterj0nes/masstin) - Lateral movement tracker for anything: any evidence in, one timeline of every login, an interactive graph to explore, a statistical hunt for what the network had never done before, and the intrusion as an MP4 or GIF.
 * [Morgue](https://github.com/etsy/morgue) - PHP Web app by Etsy for managing postmortems.
 * [Plaso](https://github.com/log2timeline/plaso) -  a Python-based backend engine for the tool log2timeline.
 * [Timesketch](https://github.com/google/timesketch) - Open source tool for collaborative forensic timeline analysis.
