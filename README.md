@@ -291,6 +291,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 
 * [Fenrir](https://github.com/Neo23x0/Fenrir) - Simple IOC scanner. It allows scanning any Linux/Unix/OSX system for IOCs in plain bash. Created by the creators of THOR and LOKI.
 * [LOKI](https://github.com/Neo23x0/Loki) - Free IR scanner for scanning endpoint with yara rules and other indicators(IOCs).
+* [smoky](https://github.com/digital-bombyx/smoky) - Open-source on-demand triage and malware scanner for Windows: checks processes, persistence, drivers, Defender state and event logs, scans files and process memory with YARA-X and ClamAV, maps findings to MITRE ATT&CK. Portable, no agent or background service.
 * [Spyre](https://github.com/spyre-project/spyre) - Simple YARA-based IOC scanner written in Go
 
 ### Timeline Tools
