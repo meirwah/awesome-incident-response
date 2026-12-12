@@ -226,6 +226,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 * [Hindsight](https://github.com/obsidianforensics/hindsight) - Internet history forensics for Google Chrome/Chromium.
 * [Hostintel](https://github.com/keithjjones/hostintel) - Pull intelligence per host.
 * [IPASIS](https://ipasis.com/) - Real-time IP reputation and email validation API for investigating suspicious interactions. Returns an Interaction Trust Score (0-100) combining VPN/proxy/Tor detection with email risk assessment in a single API call.
+* [iis-honeypot](https://github.com/gncnpk/nemesiis-honeypot) - Low-interaction IIS honeypot for NemesIIS CVE-2026-142748, logs exploit attempts as JSON, publishes IoCs and sample logs, optional AbuseIPDB/Spamhaus reporting.
 * [imagemounter](https://github.com/ralphje/imagemounter) - Command line utility and Python package to ease the (un)mounting of forensic disk images.
 * [Kansa](https://github.com/davehull/Kansa/) - Modular incident response framework in PowerShell.
 * [MFT Browser](https://github.com/kacos2000/MFT_Browser) - MFT directory tree reconstruction & record info.
