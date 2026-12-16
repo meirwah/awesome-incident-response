@@ -132,6 +132,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 
 ### Knowledge Bases
 
+* [Agent Postmortems](https://github.com/swarmproof/agent-postmortems) - Structured public database of sourced AI-agent failures (realized incidents and demonstrated hazards) with ordered causal chains, OWASP/MITRE ATLAS mappings, and JSON exports.
 * [Digital Forensics Artifact Knowledge Base](https://github.com/ForensicArtifacts/artifacts-kb) - Digital Forensics Artifact Knowledge Base
 * [Windows Events Attack Samples](https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES) - Windows Events Attack Samples
 * [Windows Registry Knowledge Base](https://github.com/libyal/winreg-kb) - Windows Registry Knowledge Base
