@@ -159,6 +159,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 * [Chainsaw](https://github.com/countercept/chainsaw) - Chainsaw provides a powerful ‘first-response’ capability to quickly identify threats within Windows event logs.
 * [Event Log Explorer](https://eventlogxp.com/) - Tool developed to quickly analyze log files and other data.
 * [Event Log Observer](https://lizard-labs.com/event_log_observer.aspx) - View, analyze and monitor events recorded in Microsoft Windows event logs with this GUI tool.
+* [evtxlens](https://github.com/joe-shenouda/evtxlens) - Windows Event Log (.evtx) triage tool built in Rust with a GPUI desktop viewer, a DFIR CLI, Sigma rule matching, process-tree reconstruction, and a read-only MCP server.
 * [Hayabusa](https://github.com/Yamato-Security/hayabusa) - Hayabusa is a Windows event log fast forensics timeline generator and threat hunting tool created by the Yamato Security group in Japan.
 * [Kaspersky CyberTrace](https://support.kaspersky.com/13850) - Threat intelligence fusion and analysis tool that integrates threat data feeds with SIEM solutions. Users can immediately leverage threat intelligence for security monitoring and incident report (IR) activities in the workflow of their existing security operations.
 * [Kelora](https://github.com/dloss/kelora) - Command-line tool for parsing, filtering, transforming and aggregating logs with embedded scripting.
