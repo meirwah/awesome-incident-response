@@ -105,6 +105,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 ### Evidence Collection
 
 * [Acquire](https://github.com/fox-it/acquire) - Acquire is a tool to quickly gather forensic artifacts from disk images or a live system into a lightweight container. This makes Acquire an excellent tool to, among others, speedup the process of digital forensic triage. It uses [Dissect](https://github.com/fox-it/dissect) to gather that information from the raw disk, if possible.
+* [agentir](https://github.com/h4-labs/agentir) - Offline pure-Go (`CGO_ENABLED=0`) DFIR collector and SQLite3/WAL/freelist/rollback-journal carver for 10 AI coding agent ecosystems (Cursor, Codex, Claude Code, OpenClaw, Gemini CLI, Aider, Windsurf, Cline, Roo Code, GitHub Copilot) with deterministic secret redaction, OCSF correlation, and zero-CDN HTML dossiers.
 * [artifactcollector](https://github.com/forensicanalysis/artifactcollector) - The artifactcollector project provides a software that collects forensic artifacts on systems.
 * [bulk_extractor](https://github.com/simsong/bulk_extractor) - Computer forensics tool that scans a disk image, a file, or a directory of files and extracts useful information without parsing the file system or file system structures. Because of ignoring the file system structure, the program distinguishes itself in terms of speed and thoroughness.
 * [Cold Disk Quick Response](https://github.com/rough007/CDQR) - Streamlined list of parsers to quickly analyze a forensic image file (`dd`, E01, `.vmdk`, etc) and output nine reports.
