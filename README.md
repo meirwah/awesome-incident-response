@@ -217,6 +217,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 
 ### Other Tools
 
+* [Cavalry](https://github.com/ThomasConway01/cavalry) - Open-source Rust CLI for incident response. It detects attacks in web server and sshd logs, removes secrets, asks peer machines running local models through Ollama to analyse the incident, and proposes nginx, Cloudflare or firewall rules that at least two peers agree on, replayed against the machine's own traffic and applied only after the operator approves.
 * [Cortex](https://thehive-project.org) - Cortex allows you to analyze observables such as IP and email addresses, URLs, domain names, files or hashes one by one or in bulk mode using a Web interface. Analysts can also automate these operations using its REST API.
 * [Crits](https://crits.github.io/) - Web-based tool which combines an analytic engine with a cyber threat database.
 * [Diffy](https://github.com/Netflix-Skunkworks/diffy) - DFIR tool developed by Netflix's SIRT that allows an investigator to quickly scope a compromise across cloud instances (Linux instances on AWS, currently) during an incident and efficiently triaging those instances for followup actions by showing differences against a baseline.
