@@ -72,6 +72,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 * [VanGuard](https://github.com/ridgelinecyberdefence/vanguard) - Cross-platform incident response toolkit with 28 pre-built use cases in a single zero-install binary. Collects memory, disk, network, and cloud artifacts with automated timeline generation.
 * [Velociraptor](https://github.com/Velocidex/velociraptor) - Endpoint visibility and collection tool
 * [X-Ways Forensics](http://www.x-ways.net/forensics/) - Forensics tool for Disk cloning and imaging. It can be used to find deleted files and disk analysis.
+* [Xcloak Security Suite](https://github.com/The-Abhishek1/XCLOAK-SECURITY-SUITE) - Self-hosted open-source SOC unifying SIEM, lightweight Go EDR (~2 MB agents for Linux/Windows/macOS), OSV/KEV vulnerability scanning, host firewall, pure-Go YARA, SOAR approvals, and Android MDM on PostgreSQL.
 * [Zentral](https://github.com/zentralopensource/zentral) - Combines osquery's powerful endpoint inventory features with a flexible notification and action framework. This enables one to identify and react to changes on OS X and Linux clients.
 
 ### Books
