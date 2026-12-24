@@ -254,6 +254,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 * [PagerDuty Incident Response Documentation](https://response.pagerduty.com/) - Documents that describe parts of the PagerDuty Incident Response process. It provides information not only on preparing for an incident, but also what to do during and after. Source is available on [GitHub](https://github.com/PagerDuty/incident-response-docs).
 * [Phantom Community Playbooks](https://github.com/phantomcyber/playbooks) - Phantom Community Playbooks for Splunk but also customizable for other use.
 * [ThreatHunter-Playbook](https://github.com/OTRF/ThreatHunter-Playbook) - Playbook to aid the development of techniques and hypothesis for hunting campaigns.
+* [Trstctl Response Playbooks](https://github.com/ctlplne/trstctl/tree/main/clients/soar) - Revoke a compromised certificate, rotate a leaked secret or retire a triggered honeytoken using the trstctl API.
 
 ### Process Dump Tools
 
