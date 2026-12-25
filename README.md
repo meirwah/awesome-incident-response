@@ -117,6 +117,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 
 ### Incident Management
 
+* [agenticSOC](https://github.com/nbajpai-code/agenticSOC) - Open-source (MIT) multi-agent SOC and incident response reference architecture built with LangGraph & LangChain, featuring Human-in-the-Loop containment gates, MITRE ATT&CK mapping, optional SIEM/SOAR connectors with mock fallbacks, and an automated triage benchmark suite.
 * [Catalyst](https://github.com/SecurityBrewery/catalyst) - A free SOAR system that helps to automate alert handling and incident response processes.
 * [CyberCPR](https://www.cybercpr.com) - Community and commercial incident management tool with Need-to-Know built in to support GDPR compliance while handling sensitive incidents.
 * [Cyphon](https://medevel.com/cyphon/) - Cyphon eliminates the headaches of incident management by streamlining a multitude of related tasks through a single platform. It receives, processes and triages events to provide an all-encompassing solution for your analytic workflow — aggregating data, bundling and prioritizing alerts, and empowering analysts to investigate and document incidents.
