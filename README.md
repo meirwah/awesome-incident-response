@@ -235,6 +235,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 * [rastrea2r](https://github.com/rastrea2r/rastrea2r) - Allows one to scan disks and memory for IOCs using YARA on Windows, Linux and OS X.
 * [RaQet](https://raqet.github.io/) - Unconventional remote acquisition and triaging tool that allows triage a disk of a remote computer (client) that is restarted with a purposely built forensic operating system.
 * [Raccine](https://github.com/Neo23x0/Raccine) - A Simple Ransomware Protection
+* [Recupero Ariane](https://recupero.io/terminal.html) - Free read-only blockchain incident-response workbench and MCP server across 54 chains for OFAC/EU/UKSL/UN sanctions screening, CEX deposit and stablecoin freeze-eligibility checks, cross-chain bridge decoding, and STIX 2.1 / CASE-UCO 1.5.0 evidence export.
 * [Wiretap](https://github.com/aixisstudio/Wiretap) - Open-source application firewall and network observer that captures outbound connections per process, evaluates them against Sigma rules and threat-intel feeds, keeps a bounded forensic ring buffer of traffic, and can automatically block suspicious flows.
 * [Stalk](https://www.percona.com/doc/percona-toolkit/2.2/pt-stalk.html) - Collect forensic data about MySQL when problems occur.
 * [Scout2](https://nccgroup.github.io/Scout2/) - Security tool that lets Amazon Web Services administrators assess their environment's security posture.
