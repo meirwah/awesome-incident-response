@@ -271,6 +271,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 * [Cutter](https://github.com/rizinorg/cutter) - Free and Open Source Reverse Engineering Platform powered by rizin.
 * [Ghidra](https://github.com/NationalSecurityAgency/ghidra) - Software Reverse Engineering Framework.
 * [Hybrid-Analysis](https://www.hybrid-analysis.com/) - Free powerful online sandbox by CrowdStrike.
+* [InfoSecKit](https://www.infoseckit.com/) - Free in-browser triage toolkit: static PE sandbox with VirusTotal results and MITRE ATT&CK mapping, a command-line explainer that decodes encoded PowerShell and writes Sigma rules, and a browser extension analyzer.
 * [Intezer](https://analyze.intezer.com/#/) - Intezer Analyze dives into Windows binaries to detect micro-code similarities to known threats, in order to provide accurate yet easy-to-understand results.
 * [Joe Sandbox (Community)](https://www.joesandbox.com/) - Joe Sandbox detects and analyzes potential malicious files and URLs on Windows, Android, Mac OS, Linux, and iOS for suspicious activities; providing comprehensive and detailed analysis reports.
 * [Mastiff](https://github.com/KoreLogicSecurity/mastiff) - Static analysis framework that automates the process of extracting key characteristics from a number of different file formats.
@@ -285,7 +286,6 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 * [Viper](https://github.com/viper-framework/viper) - Python based binary analysis and management framework, that works well with Cuckoo and YARA.
 * [Virustotal](https://www.virustotal.com) - Free online service that analyzes files and URLs enabling the identification of viruses, worms, trojans and other kinds of malicious content detected by antivirus engines and website scanners.
 * [Visualize_Logs](https://github.com/keithjjones/visualize_logs) - Open source visualization library and command line tools for logs (Cuckoo, Procmon, more to come).
-* [YARA.X](https://www.yara-x.com/) - Free in-browser triage toolkit: static PE sandbox with VirusTotal results and MITRE ATT&CK mapping, a command-line explainer that decodes encoded PowerShell and writes Sigma rules, and a browser extension analyzer. Not affiliated with VirusTotal's YARA-X.
 * [Yomi](https://yomi.yoroi.company) - Free MultiSandbox managed and hosted by Yoroi.
 
 ### Scanner Tools
