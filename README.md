@@ -46,6 +46,7 @@ Digital Forensics and Incident Response (DFIR) teams are groups of people in an 
 
 ### All-In-One Tools
 
+* [aegis-open](https://github.com/joaocunhaciberseguranca-glitch/aegis-open) - Zero-dependency, offline-first cross-platform (Windows/Linux/macOS) DFIR triage, ISO/IEC 27037 forensic bundle creator (with SHA-256 chain of custody and Autopsy Hash Set), live memory & persistence hunter, Anti-Ransomware FIM 2.0, behavioral NDR, and executive HTML/SARIF/ATT&CK Navigator dossier CLI.
 * [Belkasoft Evidence Center](https://belkasoft.com/ec) -  The toolkit will quickly extract digital evidence from multiple sources by analyzing hard drives, drive images, memory dumps, iOS, Blackberry and Android backups, UFED, JTAG and chip-off dumps.
 * [CimSweep](https://github.com/PowerShellMafia/CimSweep) - Suite of CIM/WMI-based tools that enable the ability to perform incident response and hunting operations remotely across all versions of Windows.
 * [CIRTkit](https://github.com/byt3smith/CIRTKit) - CIRTKit is not just a collection of tools, but also a framework to aid in the ongoing unification of Incident Response and Forensics investigation processes.
